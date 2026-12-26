@@ -1,0 +1,8 @@
+admin
+password
+motdepasse
+azerty 
+soleil
+lome
+bienvenue
+audit
