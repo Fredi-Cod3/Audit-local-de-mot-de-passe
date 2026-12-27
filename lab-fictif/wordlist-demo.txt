@@ -1,7 +1,7 @@
 admin
 password
 motdepasse
-azerty 
+azerty
 soleil
 lome
 bienvenue
