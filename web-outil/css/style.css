@@ -3,6 +3,10 @@ body {
     font-family: Space Grotesk;
 }
 
+body p {
+    color: whitesmoke;
+}
+
 header {
     display: flex;
     flex: 1;
@@ -30,15 +34,15 @@ main {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 20px;
 }
 
 .verif {
     background-color: #11182a;
     display: flex;
-    flex: 30px 1 30px;
-    gap: 50px;
-    margin: 30px;
+    width: 90%;
+    max-width: 1000px;
+    gap: 100px;
+    margin: 0px 20px;
     border-radius: 14px;
 }
 
@@ -46,25 +50,88 @@ main {
     display: flex;
     flex-direction: column;
     margin: 20px 0 0 20px;
+    flex: 1;
 }
 
 .analyse input {
     background-color: #080b16;
+    color: whitesmoke;
     border: solid #38508f 1px;
     border-radius: 10px;
-    width: 250px;
+    width: 100%;
     height: 40px;
 }
 
 label {
     margin-bottom: 10px;
     color: #8b5cf6;
+    font-size: 22px;
+}
+
+.criteres p {
+    margin: 3px 0;
+    color: #38bdf8;
 }
 
 .criteres {
-    margin: 0 20px 0 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-top: 50px;
+    padding-bottom: 20px;
+    padding-right: 20px;
 }
 
 .generation {
     background-color: #11182a;
+    display: flex;
+    flex-direction: column;
+    padding: 0 20px 20px 20px;
+    width: 70%;
+    max-width: 400px;
+    margin: 20px 0;
+    border-radius: 14px;
+}
+
+h2 {
+    color: #8b5cf6;
+}
+
+.generation input {
+    background-color: #080b16;
+    color: whitesmoke;
+    border: solid #38508f 1px;
+    border-radius: 10px;
+    width: 100%;
+    height: 40px;
+    margin-bottom: 10px;
+}
+
+#generateur-mdp {
+    background: linear-gradient(90deg, #5432a2, #6e00ab);
+    color: whitesmoke;
+    border: 0px;
+    padding: 15px;
+    border-radius: 10px;
+    margin-right: 10px;
+    transition: ease 300ms;
+}
+
+#generateur-mdp:hover {
+    color: #5432a2;
+    background: whitesmoke;
+    cursor: pointer;
+}
+
+#copier {
+    background: #22c55e;
+    color: whitesmoke;
+    border: 0;
+    padding: 15px 20px;
+    border-radius: 10px;
+}
+
+#copier:hover {
+    color: #22c55e;
+    background: whitesmoke;
 }

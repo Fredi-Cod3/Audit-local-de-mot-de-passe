@@ -36,7 +36,7 @@
       </section>
     
       <section class="criteres">
-        <p id="Longueur" aria-live="polite">longueur (+12 caractères)</p>
+        <p id="Longueur" aria-live="polite">Longueur (+12 caractères)</p>
         <p id="Suite imprévisible" aria-live="polite">Suite imprévisible</p>
         <p id="Majuscule" aria-live="polite">Majuscule</p>
         <p id="Minuscule" aria-live="polite">Minuscule</p>
@@ -48,8 +48,10 @@
     <section class="generation">
       <h2>Générer un mot de passe solide</h2>
       <input type="text" id="mdp-genre" readonly aria-label="Mot de passe généré" placeholder="Mot de passe généré">
-      <button type="button" id="generateur-mdp">Générer un mot de passe</button>
-      <button id="copier">Copier</button>
+      <div class="boutons">
+        <button type="button" id="generateur-mdp" class="generateur-mdp">Générer un mot de passe</button>
+        <button id="copier">Copier</button>
+      </div>
     </section>
   </main>
   <script src="https://cdn.jsdelivr.net/npm/zxcvbn@4.4.2/dist/zxcvbn.js"></script>
