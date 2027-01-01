@@ -1,0 +1,70 @@
+body {
+    background-color: #080b16;
+    font-family: Space Grotesk;
+}
+
+header {
+    display: flex;
+    flex: 1;
+}
+
+header div {
+    flex: 1;
+}
+
+header p {
+    margin-left: 10px;
+    color: whitesmoke;
+}
+
+.droite {
+    display: flex;
+    justify-content: end;
+}
+
+.gauche {
+    display: flex;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.verif {
+    background-color: #11182a;
+    display: flex;
+    flex: 30px 1 30px;
+    gap: 50px;
+    margin: 30px;
+    border-radius: 14px;
+}
+
+.analyse {
+    display: flex;
+    flex-direction: column;
+    margin: 20px 0 0 20px;
+}
+
+.analyse input {
+    background-color: #080b16;
+    border: solid #38508f 1px;
+    border-radius: 10px;
+    width: 250px;
+    height: 40px;
+}
+
+label {
+    margin-bottom: 10px;
+    color: #8b5cf6;
+}
+
+.criteres {
+    margin: 0 20px 0 0;
+}
+
+.generation {
+    background-color: #11182a;
+}

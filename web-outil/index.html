@@ -1,11 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>P03 - Vérificateur de mot de passe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/web-outil/css/style.css">
 </head>
+
 <body>
+  <header>
+    <div class="gauche">
+      <p>Logo</p>
+      <p>Club GI CYB-P03</p>
+    </div>
+    <div class="droite">
+      <p>Acceuil</p>
+      <p>A propos</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="verif">
+      <section class="analyse">
+        <label for="mot-de-passe">Entrez votre mot de passe</label>
+        <input type="password" id="mot-de-passe" placeholder="Entrez votre mot de passe">
+        <p id="force-mdp" aria-live="polite">Niveau : faible</p>
+        <div class="barre" aria-hidden="true">
+          <div class="barre-remplie" id="barre-remplie"></div>
+        </div>
+        <p id="temps-cassage" aria-live="polite">Estimation : --</p>
+      </section>
     
+      <section class="criteres">
+        <p id="Longueur" aria-live="polite">longueur (+12 caractères)</p>
+        <p id="Suite imprévisible" aria-live="polite">Suite imprévisible</p>
+        <p id="Majuscule" aria-live="polite">Majuscule</p>
+        <p id="Minuscule" aria-live="polite">Minuscule</p>
+        <p id="Symbole" aria-live="polite">Symbole</p>
+        <p id="Chiffre" aria-live="polite">Chiffre</p>
+      </section>
+    </section>
+
+    <section class="generation">
+      <h2>Générer un mot de passe solide</h2>
+      <input type="text" id="mdp-genre" readonly aria-label="Mot de passe généré" placeholder="Mot de passe généré">
+      <button type="button" id="generateur-mdp">Générer un mot de passe</button>
+      <button id="copier">Copier</button>
+    </section>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/zxcvbn@4.4.2/dist/zxcvbn.js"></script>
+  <script src="/web-outil/js/app.js" defer></script>
 </body>
+
 </html>
